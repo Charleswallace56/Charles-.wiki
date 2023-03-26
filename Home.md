@@ -34,4 +34,4 @@ Welcome to the Charles- wiki!
 
 
 
-https://get-unlimited-followers-for-instagram@ https://instagram.com/joinerlindsy?igshid=YmMyMTA2M2Y=
+https://get-unlimited-followers-for-instagram@ https://instagram.com/joinerlindsy?igshid=YmMyMTA2M2Y=.com
